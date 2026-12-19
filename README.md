@@ -7,6 +7,8 @@ time.
 - **Live app:** https://spotter-full-stack-assiginment-whea.vercel.app/
 - **Walkthrough:** https://www.youtube.com/watch?v=_jGSWVELKUM
 
+![The app after planning Bozeman to Denver: three routes, the recommended one, and the weather risk heatmap nine hours after departure](docs/overview.png)
+
 ## How it works
 
 1. **Places.** From and To suggest US, Canadian and Mexican cities as you type, and any place in those
